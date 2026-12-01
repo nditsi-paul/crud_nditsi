@@ -1,0 +1,116 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: sans-serif;
+  background-color: rgb(104, 148, 244);
+}
+form{
+  padding: 8px;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+label{
+  font-weight: bold;
+}
+
+.form_group{
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  padding: 0 4px;
+  width: 100%;
+}
+
+form h2{
+  text-align: center;
+  font-size: 20px;
+}
+
+input{
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: .4rem;
+  border: none;
+}
+
+input[type="text"]{
+  width: 50%;
+}
+
+#btn input{
+  padding: 3px 8px;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: .4rem;
+}
+
+.container{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  font-weight: bold;
+  padding:  10px;
+}
+
+.container button{
+  padding: 3px 8px;
+  background-color: blue;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  border: none;
+  border-radius: .4rem;
+}
+
+.container table{
+  width: 80%;
+  border-collapse: collapse;
+  border: 3px solid black;
+  padding: 4px;
+}
+
+thead{
+  background-color: rgb(121, 237, 121);
+  color: black;
+  font-size: 18px;
+}
+
+tbody:nth-child(even){
+  background-color: rgb(108, 206, 239);
+}
+
+td{
+  padding: 4px;
+  text-align: center;
+  border: 1px solid black;
+}
+
+
+.edit{
+  padding: 3px 8px;
+  background-color: blue;
+  color: white;
+  text-decoration: none;
+  border-radius: .4rem;
+}
+
+.delete{
+  padding: 3px 8px;
+  background-color: red;
+  color: white;
+  text-decoration: none;
+  border-radius: .4rem;
+}
